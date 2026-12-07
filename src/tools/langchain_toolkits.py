@@ -34,7 +34,7 @@ FILE_TOOLS = file_management_toolkit.get_tools()
 # Importing tools does NOT start Chromium.
 # --------------------------------------------------
 
-from tools.browser_tools import BRAUZER_TOOLS
+from tools.brauzer_tools import BRAUZER_TOOLS
 
 PLAYWRIGHT_TOOLS = BRAUZER_TOOLS
 
