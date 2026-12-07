@@ -1,0 +1,96 @@
+{
+    "8e422cce-80db-4dc6-82e3-d194c89ae789": {
+        "id": "8e422cce-80db-4dc6-82e3-d194c89ae789",
+        "title": "salom nima gaplar?",
+        "messages": [
+            {
+                "role": "user",
+                "content": "salom nima gaplar?",
+                "created_at": "2026-12-08T00:07:30.199795"
+            },
+            {
+                "role": "user",
+                "content": "nima qani!",
+                "created_at": "2026-12-08T00:10:29.013415"
+            },
+            {
+                "role": "assistant",
+                "content": "Kechirasiz, savolingizni to'liq tushunmadim. \"Nima qani!\" deb yozdingiz — nimani nazarda tutayotganingizni aniqlashtirib bersangiz, yaxshiroq yordam bera olaman.\n\nBalki quyidagilardan birini so'rayotgandirsiz:\n- Biror ma'lumotni qidirib berishimni xohlaysizmi?\n- Hujjat (Word, Excel, PDF) yaratish kerakmi?\n- Biror veb-saytda amal bajarish kerakmi?\n- Yoki oldingi javobimda nimadir tushunarsiz bo'ldimi?\n\nQisqacha yozing — qaysi vazifani bajarishimni xohlaysiz, men darhol boshlayman.",
+                "created_at": "2026-12-08T00:10:38.703234"
+            },
+            {
+                "role": "user",
+                "content": "brauzerni ochib qoshish qoy chupa chupsim",
+                "created_at": "2026-12-08T00:10:53.499386"
+            },
+            {
+                "role": "assistant",
+                "content": "Tushundim, brauzerda nimadir qilishni xohlaysiz, lekin vazifa aniq emas. Iltimos, quyidagilarni aniqlashtiring:\n\n1. Qaysi veb-saytga kirishim kerak? (to'liq manzilini yozing, masalan: https://example.com)\n2. \"Qo'shib qo'y\" deganda nimani nazarda tutyapsiz?\n   - Savatga mahsulot qo'shishmi (masalan, Chupa Chups konfetini onlayn do'kondan)?\n   - Xatcho'plarga (bookmark) qo'shishmi?\n   - Biror ro'yxat yoki jadvalga yozib qo'yishmi?\n3. Agar bu onlayn xarid bo'lsa, qaysi do'kon va qaysi mahsulot ekanini ko'rsating.\n\nShu ma'lumotlarni yozsangiz, brauzerda kerakli amalni bajarishga tayyorman.",
+                "created_at": "2026-12-08T00:11:05.946962"
+            },
+            {
+                "role": "user",
+                "content": "youtubedan",
+                "created_at": "2026-12-08T00:11:28.253513"
+            },
+            {
+                "role": "assistant",
+                "content": "Yaxshi, YouTube haqida gap ketyapti. Lekin hali aniq emas, shuning uchun bir necha savol:\n\n1. YouTube'da aynan nima qilishim kerak?\n   - Chupa Chups haqidagi videoni qidirib topishmi?\n   - Videoni \"Keyinroq ko'rish\" yoki biror pleylistga qo'shishmi?\n   - Layk bosish yoki obuna bo'lishmi?\n   - Kommentariy yozishmi?\n\n2. Qaysi video yoki kanal? Havolasini (link) yoki aniq nomini yozing.\n\n3. Agar pleylistga qo'shish yoki layk bosish kerak bo'lsa, bu sizning shaxsiy YouTube akkauntingizga kirishni talab qiladi. Akkauntingizga kirishga ruxsat berasizmi? (Agar yo'q bo'lsa, faqat video qidirib topib, havolasini berishim mumkin.)\n\nShu uchta savolga javob bersangiz, darhol boshlayman.",
+                "created_at": "2026-12-08T00:11:39.534016"
+            },
+            {
+                "role": "user",
+                "content": "brauzerni och hamdam sobirovni qoshigni qoy qani chupa chupsim deganini !",
+                "created_at": "2026-12-08T00:12:27.868985"
+            },
+            {
+                "role": "assistant",
+                "content": "# BROWSER AGENT NATIJASI\n\n# VAZIFA NATIJASI\n\n**Holat:** BAJARILDI\n\n### Natija\nBrauzer ochildi va YouTube'ga (https://www.youtube.com) kirildi. Qidiruv maydoniga \"Hamdam Sobirov Qani Chupa Chupsim\" yozilib qidirildi. Natijalar orasidan ijrochi va qo'shiq nomiga eng mos videо tanlanib ochildi. Reklama yoki cookie-dialog chiqmadi, video avtomatik ijro etila boshladi.\n\n### Topilgan video\n| Maydon | Qiymat |\n|---|---|\n| **Video nomi** | Hamdam Sobirov - Chupa Chupsim / Хамдам Собиров - Чупа Чупсим / Video Klip |\n| **Kanal** | Xamdam Sobirov (1.6M obunachi, rasmiy shaxsiy kanal) |\n| **To'liq URL** | https://www.youtube.com/watch?v=lcaqeadPvOc |\n| **Davomiyligi** | 2:43 |\n| **Ko'rishlar** | 16M |\n\n### Ijro holati\n✅ **Video ijro etilmoqda.** Tekshiruv natijalari:\n- `paused: false` — pauza emas\n- `playerState: 1` — \"playing\" holati\n- Joriy vaqt 6.8s → 15.1s gacha oshdi (ijro davom etmoqda)\n- Reklama (`ad-showing`) yo'q, ovoz o'chirilmagan (`muted: false`)\n\n### Skrinshot\n`/home/doston/PycharmProjects/TeacherAsistant/src/static/screenshots/youtube_hamdam_sobirov_chupa_chupsim.png`\n\n### Izoh\nQidiruv natijalarida bir nechta o'xshash videolar bor edi (masalan \"Chupa Chupsim Janim\", \"Chupa Chups Janim 2026\" va boshqa kanallar nusxalari). Eng mos variant sifatida **Xamdam Sobirov**ning rasmiy kanalidagi asl video klipi tanlandi. Hisobga kirilmadi, hech qanday like/comment/subscribe amali bajarilmadi.",
+                "created_at": "2026-12-08T00:13:32.586835"
+            },
+            {
+                "role": "user",
+                "content": "senga file yukladim qani tekshir qani !",
+                "created_at": "2026-12-08T00:14:41.382235"
+            },
+            {
+                "role": "assistant",
+                "content": "Fayl menga yetib kelmadi — hozircha hech qanday fayl yoki uning manzili ko'rinmayapti. Shuning uchun tekshira olmayapman.\n\nIltimos, quyidagilarni yozing:\n\n1. Faylning to'liq manzili (papka va fayl nomi), masalan: C:/Users/User/Downloads/hisobot.xlsx\n2. Fayl turi (Word, Excel, PDF, CSV, rasm va h.k.)\n3. Aynan nima tekshirilishini xohlaysiz:\n   - Xatolar yoki bo'sh joylar bormi?\n   - Raqamlar va hisob-kitoblar to'g'rimi?\n   - Matn imlosi va grammatikasi?\n   - Umumiy mazmun haqida xulosa kerakmi?\n\nShu ma'lumotlarni yozsangiz, faylni ochib, kerakli tekshiruvni bajaraman.",
+                "created_at": "2026-12-08T00:14:52.093755"
+            }
+        ],
+        "created_at": "2026-12-08T00:07:15.724672"
+    },
+    "36e3b2fe-49fa-461c-85cf-f0b7d432932f": {
+        "id": "36e3b2fe-49fa-461c-85cf-f0b7d432932f",
+        "title": "d",
+        "messages": [
+            {
+                "role": "user",
+                "content": "d",
+                "created_at": "2026-12-08T00:15:32.269986"
+            },
+            {
+                "role": "assistant",
+                "content": "Xabaringiz juda qisqa ko'rinadi — \"d\" degani nimani nazarda tutganingizni aniqlay olmadim. Qanday yordam kerakligini bir oz batafsil yozib yubora olasizmi? Masalan: internetdan ma'lumot qidirish, hujjat (Word, Excel, PDF) yaratish, veb-saytda biror amal bajarish yoki dasturlash bo'yicha savol.",
+                "created_at": "2026-12-08T00:15:43.064608"
+            },
+            {
+                "role": "user",
+                "content": "demak brauzerni ochib brauzerda python haqida malumotlarni qidir qani !",
+                "created_at": "2026-12-08T00:16:02.637181"
+            },
+            {
+                "role": "assistant",
+                "content": "# XATOLIKLAR\n\n- Browser Agent: RuntimeError: Event loop is closed",
+                "created_at": "2026-12-08T00:16:16.354903"
+            },
+            {
+                "role": "user",
+                "content": "davom qilsin !",
+                "created_at": "2026-12-08T00:16:26.892130"
+            }
+        ],
+        "created_at": "2026-12-08T00:15:27.107844"
+    }
+}
